@@ -10,3 +10,9 @@ pingouin==0.5.5
 openpyxl
 xlrd
 jupyterlab
+
+# Additional imports in the current notebook
+scipy
+ipython
+adjustText
+prince

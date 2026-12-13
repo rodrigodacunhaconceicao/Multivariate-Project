@@ -4,7 +4,9 @@ Academic multivariate analysis comparing EU countries across **young**, **middle
 
 ## Current work
 
-The current analysis uses **dataset_2.xlt**. The two notebooks preserved here are earlier versions which still read four separate age-group datasets; they have not been adapted to the current single-dataset workflow.
+The current exploratory workflow is [Multivariateproject_new.ipynb](Multivariateproject_new.ipynb), using **dataset_2.xlt**, with factor analysis, clustering and correspondence analysis. The two other notebooks are earlier versions using four separate datasets.
+
+The current notebook's code is preserved; saved outputs were cleared to omit large embedded animations. It has not been rerun or validated as a final analysis. Review the `Slovak Republic` / `Slovakia` naming mismatch, differing fitting and plotting samples, and sparse frequencies in the country-by-cluster chi-square analysis before interpreting conclusions.
 
 ## Files
 
