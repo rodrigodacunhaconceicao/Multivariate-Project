@@ -28,3 +28,12 @@ The second notebook includes alternative variable-removal experiments: running a
 ## Separate project
 
 Parking Garage is an independent project in R. Its original report is in [parking-garage-occupancy-original](https://github.com/rodrigodacunhaconceicao/parking-garage-occupancy-original); the R/Quarto source is in [parking-occupancy-prediction](https://github.com/rodrigodacunhaconceicao/parking-occupancy-prediction).
+
+## Presentation materials
+
+- [PDF presentation](presentations/Quality_of_Life_redesigned.pdf)
+- [Editable PowerPoint](presentations/Quality_of_Life_redesigned.pptx)
+
+These are the existing presentation files created for the project, preserved without editing or independent statistical validation. The analysis limitations noted above still apply.
+
+The current notebook was refreshed from the local `Multivariateproject.ipynb` snapshot on 14 December 2026. Source cells were preserved and saved outputs cleared; it has not been rerun as part of this update.
